@@ -42,6 +42,9 @@ Stop the Spring Boot server once testing is complete.
 
 ## Program 
 
+### Project Structure
+
+```text
 simplewebserver/
 ├── src/
 │   └── main/
@@ -52,6 +55,7 @@ simplewebserver/
 │       └── resources/
 │           └── application.properties
 ├── pom.xml
+```
 
  ### Pom.xml
 
