@@ -165,7 +165,7 @@ spring.application.name=simplewebserver
 
 
 
-Output:
+# Output:
 <img width="1440" height="830" alt="ex01(a)" src="https://github.com/user-attachments/assets/e25927b6-a1e3-41fb-87de-c112c3090a4c" />
 
 <img width="1440" height="847" alt="ex01" src="https://github.com/user-attachments/assets/55a604b3-ff73-4470-b9c3-1d4a2ad47b7f" />
